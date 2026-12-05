@@ -671,7 +671,7 @@ jobs:
         if: env.SUSFS_ENABLE == 'true' && env.SUSFS_UPDATE == 'true' && env.PURE_KERNEL != 'true'
         run: |
           cd $GITHUB_WORKSPACE/device_kernel/
-          cp /tmp/Patches/Patch/susfs_upgrade_to_157.patch ./
+          sh NonGKI_Kernel_Patches/cleanenv/fix_susfs_istate.sh/fix_susfs_istate.sh .
 
           patch -p1 < susfs_upgrade_to_157.patch || true
 
