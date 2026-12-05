@@ -666,7 +666,7 @@ jobs:
         shell: bash
         run: |
           cd $GITHUB_WORKSPACE/device_kernel/
-              sh NonGKI_Kernel_Patches/cleanenv/fix_susfs_istate.sh .
+          sh NonGKI_Kernel_Patches/cleanenv/fix_susfs_istate.sh/fix_susfs_istate.sh .
       - name: Updated SUSFS Version
         if: env.SUSFS_ENABLE == 'true' && env.SUSFS_UPDATE == 'true' && env.PURE_KERNEL != 'true'
         run: |
